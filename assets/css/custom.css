@@ -1,0 +1,69 @@
+/* Font and vertical padding adjustments (all screen sizes) */
+.wide-hero {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+/* Slightly shrink Experience job titles so "(Propulsion Systems)" stays on one line */
+.compact-exp h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+/* Slightly shrink Experience bullet text to remove orphan wrapped words */
+.compact-exp li {
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* Width controls for tablet/desktop screens (keeps phones at full responsive width).
+   min(75vw, 1200px) uses 75% of the screen width, capped at 1200px on wide monitors. */
+@media (min-width: 768px) {
+  /* 1. Hero / Bio section */
+  .wide-hero .max-w-7xl {
+    max-width: min(75vw, 1200px);
+  }
+
+  /* 2. "My Research" text column */
+  .wide-research .max-w-prose,
+  .wide-research .prose {
+    max-width: min(75vw, 1200px);
+  }
+
+  /* 3. Experience timeline */
+  .compact-exp .max-w-7xl,
+  .compact-exp .max-w-5xl,
+  .compact-exp .max-w-4xl,
+  .compact-exp .max-w-3xl,
+  .compact-exp .max-w-2xl {
+    max-width: min(75vw, 1200px);
+  }
+
+  /* 4. Awards page */
+  .awards-width .container,
+  .awards-width .max-w-prose,
+  .awards-width .max-w-lg,
+  .awards-width .max-w-xl,
+  .awards-width .max-w-2xl,
+  .awards-width .max-w-3xl,
+  .awards-width .max-w-4xl,
+  .awards-width .max-w-5xl,
+  .awards-width .max-w-6xl,
+  .awards-width .max-w-7xl {
+    max-width: min(75vw, 1200px) !important;
+  }
+
+  /* 5. Skills page */
+  .skills-width .container,
+  .skills-width .max-w-prose,
+  .skills-width .max-w-lg,
+  .skills-width .max-w-xl,
+  .skills-width .max-w-2xl,
+  .skills-width .max-w-3xl,
+  .skills-width .max-w-4xl,
+  .skills-width .max-w-5xl,
+  .skills-width .max-w-6xl,
+  .skills-width .max-w-7xl {
+    max-width: min(75vw, 1200px) !important;
+  }
+}
