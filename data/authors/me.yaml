@@ -55,7 +55,7 @@ education:
     start: 2026-09-01
     # end: -
     summary: |
-      # to be written here
+      Thermofluids
     button:
       text: Download dissertation
       url: /resume.pdf
@@ -63,13 +63,13 @@ education:
       
   - degree: MS Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
-    start: 2013-09-01
-    end: 2015-05-31
+    start: 2021-09-01
+    end: 2024-10-01
     
   - degree: BEng Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
-    start: 2021-09-01
-    end: 2024-10-01
+    start: 2016-09-01
+    end: 2020-07-01
 
 experience:
   - role: Senior AI Research Scientist
@@ -108,11 +108,9 @@ skills:
 
 languages:
   - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
+    level: IELTS 7.5
+    label: Professional Fluency
+
 
 awards:
   - title: Best Paper Award
