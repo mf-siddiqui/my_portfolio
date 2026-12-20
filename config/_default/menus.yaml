@@ -21,7 +21,7 @@ main:
     weight: 40
     
   - name: Skills
-    url: /#talks
+    url: skills/
     weight: 50
 
   - name: Certification
