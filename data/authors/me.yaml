@@ -261,20 +261,20 @@ languages:
 awards:
   - title: "Postgraduate Scholarship"
     awarder: "The University of Hong Kong (HKU)"
-    # date: "YYYY-MM-DD"
+    # date: 2026-09-01"
     icon: hero/trophy
      
   - title: "NUST Merit Based Scholarship"
     awarder: "National University of Sciences and Technology (NUST)"
-    # date: "YYYY-MM-DD"
+    # date: 2016-09-01
     icon: hero/trophy
   
   - title: "Climathon (Sustainability Engineering Design Challenge) - Runner-up"
     # awarder: "The Nest I/O P@sha Tech Incubator"
-    # date: "YYYY-MM-DD"
+    date: 2018-03-01
     icon: hero/trophy
   
   - title: "FGEBF Scholarship for Undergraduate Studies"
     awarder: "FGEBF"
-    # date: "YYYY-MM-DD"
+    # date: 2014-06-01
     icon: hero/trophy
