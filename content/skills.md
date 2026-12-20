@@ -9,7 +9,7 @@ design:
 sections:
   - block: resume-skills
     content:
-      title: Skills & Hobbies
+      title: Technical Skills
       username: me
     design:
       spacing:
@@ -17,7 +17,7 @@ sections:
 
   - block: resume-languages
     content:
-      title: Languages
+      title: Language Skills
       username: me
     design:
       spacing:
