@@ -55,6 +55,9 @@ sections:
         Please reach out to collaborate 😃
     design:
       columns: '1'
+      css_class: 'wide-research'
+      spacing:
+        padding: ['1.5rem', '0', '1.5rem', '0']
   
   
   - block: collection
