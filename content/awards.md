@@ -14,5 +14,5 @@ sections:
     design:
       date_format: January 2006
       spacing:
-        padding: ['20px', '0', '20px', '0']
+        padding: ['1.5rem', '0', '1.5rem', '0']
 ---
