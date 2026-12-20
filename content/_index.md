@@ -6,6 +6,8 @@ date: 2022-10-24
 type: landing
 
 sections:
+  
+  
   - block: resume-biography-3
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
@@ -33,6 +35,14 @@ sections:
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
+      design:
+      # Choose a layout view
+      view: card
+      # Reduce spacing
+      css_class: 'wide-hero'
+      spacing:
+        padding: ['1rem', '0', '1.5rem', '0'] 
+  
   - block: markdown
     content:
       title: '📚 My Research'
@@ -45,6 +55,8 @@ sections:
         Please reach out to collaborate 😃
     design:
       columns: '1'
+  
+  
   - block: collection
     id: papers
     content:
@@ -56,6 +68,9 @@ sections:
     design:
       view: article-grid
       columns: 2
+  
+  
+  
   - block: collection
     content:
       title: Recent Publications
@@ -75,6 +90,10 @@ sections:
           - events
     design:
       view: card
+  
+  
+  
+  
   - block: collection
     id: news
     content:
@@ -102,8 +121,12 @@ sections:
       # Choose a layout view
       view: card
       # Reduce spacing
+      css_class: 'wide-hero'
       spacing:
-        padding: [0, 0, 0, 0]
+        padding: ['1rem', '0', '1.5rem', '0'] 
+  
+  
+  
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
