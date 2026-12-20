@@ -2,7 +2,7 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Personal Website
+  display: SIDDIQUI, Muhammad Furqan
   given: Muhammad Furqan
   family: SIDDIQUI
   alternate: ''  # Example: 王伟
