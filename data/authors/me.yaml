@@ -75,12 +75,17 @@ education:
       - NSGA-II based Multi-Objective Design Optimization (ANSYS OPTIMIZATION TOOLBOX)
 
       Courses:
-      Advance Fluid Mechanics | CFD | Advance Research Methodology | Advance Engineering Mathematics (PDEs) | Sustainable Energy Systems | Convection Heat Transfer | Power Plant Engineering
+      Advance Fluid Mechanics, Computational Fluid Dynamics, Advance Research Methodology, Advance Engineering Mathematics (PDEs), Sustainable Energy Systems, Convection Heat Transfer, Power Plant Engineering
 
   - degree: BEng Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
     start: 2016-09-01
     end: 2020-07-01
+    summary: |
+      Activities and societies: TedX Organizing Committee Member
+      Capstone Project: Design of Benchtop Multi-purpose CNC Milling & 3D Printing Machine
+      Key Courses: Machine Design, CAD, FFA, CFD, Numerical/ Computational Methods, Renewable Energy Technologies, Heat & Mass Transfer, HVAC, IC Engines, Material Science, Control Systems, Instrumentation, Project Management, Eng. Economics, Entrepreneurship, Technical & Business Writing
+
 
 experience:
   - role: Doctoral Researcher
