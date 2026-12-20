@@ -24,7 +24,7 @@ main:
     url: skills/
     weight: 50
 
-  - name: Certification
+  - name: Certifications
     url: courses/
     weight: 60
     
