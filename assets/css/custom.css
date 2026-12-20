@@ -1,0 +1,16 @@
+/* 1. Widen the hero/bio section (reduces left & right empty margins) */
+.wide-hero .max-w-7xl {
+  max-width: 94%;
+}
+
+/* Optional: slightly reduce extra top padding inside the hero container */
+.wide-hero {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+/* 2. Widen the "My Research" text column */
+.wide-research .max-w-prose,
+.wide-research .prose {
+  max-width: 90%;
+}
