@@ -35,3 +35,33 @@
   font-size: 0.92rem;
   line-height: 1.5;
 }
+
+/* Percentage width control for Awards and Skills on tablet/desktop screens.
+   Change 80vw to any percentage of your screen width (e.g., 70vw = 70%, 85vw = 85%). */
+@media (min-width: 768px) {
+  .awards-width .container,
+  .awards-width .max-w-prose,
+  .awards-width .max-w-lg,
+  .awards-width .max-w-xl,
+  .awards-width .max-w-2xl,
+  .awards-width .max-w-3xl,
+  .awards-width .max-w-4xl,
+  .awards-width .max-w-5xl,
+  .awards-width .max-w-6xl,
+  .awards-width .max-w-7xl {
+    max-width: 80vw !important;
+  }
+
+  .skills-width .container,
+  .skills-width .max-w-prose,
+  .skills-width .max-w-lg,
+  .skills-width .max-w-xl,
+  .skills-width .max-w-2xl,
+  .skills-width .max-w-3xl,
+  .skills-width .max-w-4xl,
+  .skills-width .max-w-5xl,
+  .skills-width .max-w-6xl,
+  .skills-width .max-w-7xl {
+    max-width: 80vw !important;
+  }
+}
