@@ -265,7 +265,6 @@ awards:
     # date: "YYYY-MM-DD"
     icon: hero/trophy
 
-
 awards:
   - title: Best Paper Award
     awarder: NeurIPS
