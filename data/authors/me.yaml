@@ -66,6 +66,16 @@ education:
     institution: National University of Sciences and Technology (NUST)
     start: 2021-09-01
     end: 2024-10-01
+    summary: |
+      Thesis: Design Optimization of Micro Gas Turbine Combustor through AI based Technique (Multi-Objective Genetic Algorithm - NSGA-II)
+      - Thermodynamic Modeling of Reheat Bryton Cycle (EES)
+      - Analytical Modeling of 200 kw MGT Combustor (Python)
+      - Parametric CAD Modeling of Combustor (SOLIDWORKS)
+      - Numerical Analysis of Combustor Performance (ANSYS FLUENT)
+      - NSGA-II based Multi-Objective Design Optimization (ANSYS OPTIMIZATION TOOLBOX)
+
+      Courses:
+      Advance Fluid Mechanics | CFD | Advance Research Methodology | Advance Engineering Mathematics (PDEs) | Sustainable Energy Systems | Convection Heat Transfer | Power Plant Engineering
 
   - degree: BEng Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
