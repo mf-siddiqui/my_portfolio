@@ -11,7 +11,7 @@ name:
 postnominals:
   - PhD (under-progress)
 status:
-  icon: "📖"
+#  icon: "📖"
 role: Doctoral Researcher
 bio: |
   An outcome-driven engineer with 6+ years of experience in industrial and academic R&D
