@@ -12,6 +12,7 @@ sections:
       username: me
       title: Awards
     design:
+      css_class: 'awards-width'
       date_format: January 2006
       spacing:
         padding: ['1.5rem', '0', '1.5rem', '0']
