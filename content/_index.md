@@ -41,7 +41,7 @@ sections:
       # Reduce spacing
       css_class: 'wide-hero'
       spacing:
-        padding: ['1rem', '0', '1.5rem', '0'] 
+        padding: ['1.5rem', '0', '1.5rem', '0'] 
   
   - block: markdown
     content:
@@ -84,6 +84,9 @@ sections:
         exclude_featured: false
     design:
       view: citation
+  
+  
+  
   - block: collection
     id: talks
     content:
@@ -126,7 +129,7 @@ sections:
       # Reduce spacing
       css_class: 'wide-hero'
       spacing:
-        padding: ['1rem', '0', '1.5rem', '0'] 
+        padding: ['1.5rem', '0', '1.5rem', '0'] 
   
   
   
