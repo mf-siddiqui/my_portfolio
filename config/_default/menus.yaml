@@ -20,15 +20,15 @@ main:
     url: projects/
     weight: 40
     
-  - name: Skillset
+  - name: Skills
     url: /#talks
     weight: 50
 
-  - name: Certification & Awards
+  - name: Certification
     url: courses/
     weight: 60
     
-  - name: News
+  - name:  Awards
     url: /#news
     weight: 70
 
