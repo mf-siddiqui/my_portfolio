@@ -263,12 +263,7 @@ awards:
     awarder: "The University of Hong Kong (HKU)"
     # date: "YYYY-MM-DD"
     icon: hero/trophy
-    
-  - title: "NUST Merit Based Scholarship"
-    awarder: "National University of Sciences and Technology (NUST)"
-    # date: "YYYY-MM-DD"
-    icon: hero/trophy
-    
+     
   - title: "NUST Merit Based Scholarship"
     awarder: "National University of Sciences and Technology (NUST)"
     # date: "YYYY-MM-DD"
