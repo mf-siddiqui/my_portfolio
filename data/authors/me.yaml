@@ -266,19 +266,34 @@ languages:
     label: Native or Bilingual
 
 awards:
-  - title: "Postgraduate Scholarship"
+  - title: "Postgraduate Scholarship (PGS) Award"
     awarder: "The University of Hong Kong (HKU)"
     date: 2026-09-01
     icon: hero/trophy
      
-  - title: "NUST Merit Based Scholarship"
+  - title: "3rd Position (Master’s Degree)"
     awarder: "National University of Sciences and Technology (NUST)"
-    date: 2016-09-01
+    date: 2024-10-01
+    icon: hero/trophy
+  
+  - title: "Excellent Technical Team Leader Award"
+    awarder: "Naval Research & Development Institute"
+    date: 2025-01-01
+    icon: hero/trophy  
+  
+  - title: "4th Position (Bachelor’s Degree)"
+    awarder: "National University of Sciences and Technology (NUST)"
+    date: 2020-07-01
     icon: hero/trophy
   
   - title: "Climathon (Sustainability Engineering Design Challenge) - Runner-up"
     awarder: "The Nest I/O P@sha Tech Incubator"
     date: 2018-03-01
+    icon: hero/trophy
+
+  - title: "NUST Merit Based Scholarship"
+    awarder: "National University of Sciences and Technology (NUST)"
+    date: 2016-09-01
     icon: hero/trophy
   
   - title: "FGEBF Scholarship for Undergraduate Education"
