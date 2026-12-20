@@ -29,7 +29,7 @@ main:
     weight: 60
     
   - name:  Awards
-    url: /#news
+    url: awards/
     weight: 70
 
 
