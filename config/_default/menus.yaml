@@ -16,7 +16,7 @@ main:
     url: /#papers
     weight: 30
     
-  - name: Eng. Projects
+  - name: Projects
     url: projects/
     weight: 40
     
