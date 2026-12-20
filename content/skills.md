@@ -12,6 +12,7 @@ sections:
       title: Technical Skills
       username: me
     design:
+      css_class: 'skills-width'
       spacing:
         padding: ['1.5rem', '0', '1.5rem', '0']
 
@@ -20,6 +21,7 @@ sections:
       title: Language Skills
       username: me
     design:
+      css_class: 'skills-width'
       spacing:
         padding: ['1.5rem', '0', '1.5rem', '0']
 ---
