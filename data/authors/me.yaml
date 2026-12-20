@@ -7,21 +7,21 @@ name:
   family: SIDDIQUI
   alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
-  pronouns:  
+  pronouns: ''
 postnominals:
   - PhD (under-progress)
 status:
-  icon: "☕️"
+  icon: "📖"
 role: Doctoral Researcher
 bio: |
-  I am a outcome driven engineer with 6+ years of experience in industial and academic R&D 
-  in areas of mechanical, aero-structural, propulsion and energy systems development from the 
-  conception to detailed design, and testing. 
-  
-  I am proficient with First Principle Methods, Analytical Modelling, CAD, DFM/A, FEA, CFD, 
-  & Multi-Physics Optimization. I enjoy engineering design, impactful research, lead with ownership, 
-  thrive in fast paced environments, and love to collaborate in cross-disciplinary teams to drive the 
-  end-to-end product innovation.
+  I am an outcome-driven engineer with 6+ years of experience in industrial and academic R&D
+  in areas of mechanical, aero-structural, propulsion, and energy systems development from
+  conception to detailed design and testing.
+
+  I am proficient with First Principle Methods, Analytical Modelling, CAD, DFM/A, FEA, CFD,
+  and Multi-Physics Optimization. I enjoy engineering design and impactful research, lead with
+  ownership, thrive in fast-paced environments, and love to collaborate in cross-disciplinary
+  teams to drive end-to-end product innovation.
 
 affiliations:
   - name: The University of Hong Kong
@@ -31,8 +31,8 @@ links:
   - icon: at-symbol
     url: mailto:siddiqui.mf@outlook.com
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
+  # - icon: brands/x
+  #   url: https://x.com/your_handle
   - icon: brands/github
     url: https://github.com/mf-siddiqui
   - icon: brands/linkedin
@@ -56,60 +56,214 @@ education:
     # end: -
     summary: |
       Thermofluids
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-      
+    # Uncomment and update the URL once your dissertation or CV PDF is uploaded to static/uploads/
+    # button:
+    #   text: Download dissertation
+    #   url: /uploads/resume.pdf
+    #   icon: hero/arrow-down-tray
+
   - degree: MS Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
     start: 2021-09-01
     end: 2024-10-01
-    
+
   - degree: BEng Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
     start: 2016-09-01
     end: 2020-07-01
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Doctoral Researcher
+    org: The University of Hong Kong
+    start: 2026-09-01
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Hong Kong SAR — PhD research in Mechanical Engineering (Thermofluids).
+
+  - role: Research Assistant
+    org: The Hong Kong Polytechnic University
+    start: 2025-01-01
+    end: 2026-07-31
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Kowloon, Hong Kong SAR
+      - Developed models of novel energy systems to investigate thermodynamic, economic & environmental impacts using MATLAB & REFPROP.
+      - Optimized energy, exergy, economic & environmental performance of waste heat recovery systems using NSGA-II & Decision Analysis Techniques.
+      - Analyzed hybrid-nano-fluids based spray-cooling of high-power electronics using ANSYS Fluent multiphase models.
+
+  - role: "Mechanical Design Engineer (Propulsion Systems)"
+    org: "Naval R&D Institute - PNEC"
+    start: 2023-06-01
+    end: 2025-01-31
+    summary: |
+      Karachi, Pakistan
+      - Designed Micro Gas Turbine combustor, analyzed and optimized its performance — achieving 12% reduction in fuel consumption, 20% reduction in size & 6% reduction in cost (compared to baseline).
+      - Utilized CATIA V5, Ansys ICEM CFD, Fluent & Optimization toolbox for design, pre-processing, CFD analysis and optimization for the combustor.
+      - Drafted part / assembly drawings for prototype manufacturing, and testing procedures for testing & validation.
+      - Contributed towards design optimization of radial compressor-diffuser for maximum pressure ratio.
+      - Contributed towards design of test benches for 100-200 HP aero-engines, customized for BRP Rotax 914-UL2.
+
+  - role: "Mechanical Design Engineer (Thermal Systems)"
+    org: "Naval R&D Institute - PNEC"
+    start: 2022-12-01
+    end: 2023-05-31
+    summary: |
+      Karachi, Pakistan
+      - Designed IP65 enclosures for high-power electronics & industrial PCs incorporating air & liquid cooling mechanisms.
+      - Analyzed the cooling performance of enclosures, micro-channels, and heat sinks using the CHT method in Ansys Fluent.
+      - Drafted drawings & technical documentation for design reviews, manufacturing & validation.
+
+  - role: "Mechanical Design Engineer (Airframe Structures)"
+    org: "Naval R&D Institute - PNEC"
+    start: 2021-06-01
+    end: 2022-11-30
+    summary: |
+      Karachi, Pakistan
+      - Optimized the composite airframe of a VTOL drone through structural analysis and multi-objective aero-elastic optimization — resulting in 23% weight reduction & 13% cost reduction.
+      - Designed CFFP composite airframe for VTOL & acrobatic UAV for experimental applications.
+      - Analyzed aero-elastic structural performance using coupled CFD-FEA techniques & validated computations using first-principle methods.
+      - Utilized Trade-off studies, Fault Tree Analysis & Design-FMEA tools to consolidate baseline designs.
+      - Refined critical members & joints using Multi-Objective Design Optimization & Topology Optimization techniques; consolidated the final design to meet manufacturing/assembly process requirements.
+      - Established prototyping & testing requirements through DVP&R & D-FMEA tools.
+      - Contributed towards multiple ongoing design & analysis activities in the group.
+
+  - role: "Mechanical Design Engineer (Mechanisms & Actuation)"
+    org: "Naval R&D Institute - PNEC"
+    start: 2020-06-01
+    end: 2021-05-31
+    summary: |
+      Karachi, Pakistan
+      - Designed landing gears for an experimental F-class aircraft: defined structural & mechanisms architecture, selected materials & COTS parts, led CAD & analysis — passed client reviews & secured the follow-up prototyping project.
+      - Computed optimized dimensions through analytical modeling of actuation dynamics using MATLAB.
+      - Developed detailed CAD assembly including COTS & custom parts considering DFM/A utilizing CATIA V5.
+      - Performed dynamics & transient-structural simulations to assess functional performance using ANSYS.
+      - Filed the organizational patent for the retraction, deployment, position-locking & steering mechanisms for landing gears of a 1600kg fixed-wing experimental aircraft.
+      - Contributed to modeling, simulation and development of a high-pressure pneumatic launcher for UAVs.
+      - Drafted technical documentation and provided cross-departmental support during prototype development & validation.
+
+  - role: "Undergraduate Research Assistant (Composite Materials Lab)"
+    org: "National University of Sciences and Technology (NUST)"
+    start: 2019-10-01
+    end: 2020-03-31
+    summary: |
+      Karachi, Sindh, Pakistan
+      - Designed & analyzed purpose-tailored composite laminates for automotive, marine & aerospace applications.
+      - Manufactured composite parts through vacuum-assisted RTM, out-of-autoclave & pre-preg oven curing techniques.
+      - Developed an empirical relation for quality assessment of composite parts using test data (DT/Ultrasonic NDT).
+      - Performed mechanical characterization of Carbon/Glass/Quartz/Kevlar-Epoxy composite lamination schemes per ASTM 7078 Shear, ASTM D695 Compression, ASTM D7264 Flexure, and ASTM D3039 Tensile testing procedures.
+      - Analyzed test data & prepared comprehensive test reports/presentations for the team and Principal Investigator.
+
+  - role: "Undergraduate Research Assistant (Modeling & Simulation Lab)"
+    org: "National University of Sciences and Technology (NUST)"
+    start: 2019-07-01
+    end: 2019-09-30
+    summary: |
+      - Performed preliminary sizing of concept aerial vehicles using the Matching Plot technique.
+      - Developed 3D aerodynamic models using Xplane Plane Maker.
+      - Aided in the assessment of flight performance with a test pilot.
+
+  - role: "Engineering Aide (Additive Manufacturing & Reverse Engineering Lab)"
+    org: "National University of Sciences and Technology (NUST)"
+    start: 2019-01-01
+    end: 2019-06-30
+    summary: |
+      - Reverse engineered 2 dies/molds from actual parts through 3D scanning & feature extraction using Geomagic DesignX.
+      - Developed editable CAD models of complex parts via reverse engineering workflows (3D point cloud acquisition, cleaning, meshing, curve extraction, surface fitting, deviation analysis, and solid modeling using Geomagic DesignX & SOLIDWORKS).
+      - Manufactured prototype parts using a 3D printer for dimensional validation.
+      - Hands-on experience with EinScan HX 3D laser scanner, Vanta XRF material analyzer, and Prusa i3 3D printer.
+
+  - role: "Engineering Aide (Computer Aided Manufacturing Center)"
+    org: "National University of Sciences and Technology (NUST)"
+    start: 2018-07-01
+    end: 2018-12-31
+    summary: |
+      - Planned machining operations & performed QA of manufactured parts utilizing ASME Y14.5 GD&T standard drawings.
+      - Assisted in programming CNC milling & laser cutting machines using Siemens NX CAM.
+      - Acquired working knowledge of CNC milling, plasma cutting, grinding, dies, molds, and part manufacturing.
+      - Hands-on experience with HARTFORD MVP-10 4-axis CNC milling center and AVID 3-axis CNC routing & plasma cutting machines.
+
+  - role: "Production Engineering Intern (Injection Molding & Sheet Metal Forming Shops)"
+    org: Dawlance
+    start: 2018-06-01
+    end: 2018-06-30
+    summary: |
+      Karachi, Pakistan
+      - Aided in planning, scheduling, and setting KPIs of production floor jobs to meet delivery timelines.
+      - Assisted in execution of Lean Six-Sigma processes, Root Cause Analysis (RCA), and Failure Mode Effects Analysis (FMEA) studies for continuous improvement goals.
+
+  - role: "Manufacturing Engineering Intern (Marking & Cutting Shop)"
+    org: "Karachi Shipyard & Engineering Works Limited"
+    start: 2017-06-01
+    end: 2017-08-31
+    summary: |
+      Karachi, Pakistan
+      - Drafted Engineering Drawings (EDs) with Geometric Dimensioning & Tolerancing (GD&T) standards.
+      - Assisted in generation of CAM for laser cutting & plasma cutting machines using Siemens NX.
+      - Performed Phased Array Ultrasonic Testing (PAUT) & Dye Penetration Testing (DPT) of welded joints.
+      - Prepared technical progress reports & process documents.
 
 skills:
-  - name: Technical Skills
+  - name: "CAD, PLM & Manufacturing"
     items:
-      - label: Python
+      - label: "SOLIDWORKS (CSWP)"
         level: 5
-      - label: Machine Learning
+      - label: "CATIA V5"
         level: 5
-      - label: Cloud Computing
+      - label: "Siemens NX (CAD/CAM)"
         level: 4
-  - name: Research & Communication
+      - label: "Geomagic DesignX"
+        level: 4
+      - label: "DFM/A & ASME Y14.5 GD&T"
+        level: 5
+      - label: ENOVIA
+        level: 4
+  - name: "CAE, Simulation & Optimization"
     items:
-      - label: Academic Writing
+      - label: "ANSYS Fluent (CFD, CHT, Multiphase)"
         level: 5
-      - label: Conference Presentations
+      - label: "ANSYS ICEM CFD"
         level: 4
-      - label: Grant Proposals
+      - label: "ANSYS Mechanical (FEA & Transient Structural)"
+        level: 5
+      - label: "Fluid-Structure Interaction (FSI)"
+        level: 4
+      - label: "MATLAB & Simulink / REFPROP"
+        level: 5
+      - label: "Multi-Physics & NSGA-II Optimization"
+        level: 5
+  - name: "Research & Engineering"
+    items:
+      - label: Scholarly Research
+        level: 5
+      - label: Research Writing
+        level: 5
+      - label: Equipment Design
+        level: 5
+      - label: "Composite Characterization (ASTM / NDT)"
         level: 4
 
 languages:
   - name: English
     level: IELTS 7.5
     label: Professional Fluency
+  - name: Urdu
+    level: 5
+    label: Native or Bilingual
+
+awards:
+  - title: "NUST Merit Based Scholarship"
+    awarder: "National University of Sciences and Technology (NUST)"
+    # date: "YYYY-MM-DD"
+  - title: "NUST Merit Based Scholarship"
+    awarder: "National University of Sciences and Technology (NUST)"
+    # date: "YYYY-MM-DD"
+    icon: hero/trophy
+  - title: "Runner-up Climathon (sustainability engineering design challenge)"
+    # awarder: ""
+    # date: "YYYY-MM-DD"
+    icon: hero/trophy
+  - title: "FGEBF Scholarship for Undergraduate Studies"
+    awarder: "FGEBF"
+    # date: "YYYY-MM-DD"
+    icon: hero/trophy
 
 
 awards:
