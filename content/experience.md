@@ -15,7 +15,7 @@ sections:
     content:
       username: me
     design:
-      css_class: 'compact-exp'
+      css_class: 'compact-exp exp-only'
       # Hugo date format
       date_format: 'January 2006'
       # Education or Experience section first?
