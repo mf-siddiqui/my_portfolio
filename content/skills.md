@@ -47,8 +47,7 @@ sections:
             <h3>Research Writing Tools</h3>
             <ul>
               <li>OriginPro</li>
-              <li>Minitab</li>
-              <li>Tecplot</li>
+              <li>Minitab, & Tecplot</li>
               <li>LaTeX</li>
             </ul>
           </div>
