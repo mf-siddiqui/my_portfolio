@@ -21,13 +21,13 @@
 @media (min-width: 768px) {
   /* 1. Hero / Bio section */
   .wide-hero .max-w-7xl {
-    max-width: min(75vw, 1400px);
+    max-width: min(75vw, 1600px);
   }
 
   /* 2. "My Research" text column */
   .wide-research .max-w-prose,
   .wide-research .prose {
-    max-width: min(75vw, 1400px);
+    max-width: min(75vw, 1600px);
   }
 
   /* 3. Experience timeline */
@@ -36,7 +36,7 @@
   .compact-exp .max-w-4xl,
   .compact-exp .max-w-3xl,
   .compact-exp .max-w-2xl {
-    max-width: min(75vw, 1400px);
+    max-width: min(75vw, 1600px);
   }
 
   /* 4. Awards page */
@@ -50,7 +50,7 @@
   .awards-width .max-w-5xl,
   .awards-width .max-w-6xl,
   .awards-width .max-w-7xl {
-    max-width: min(75vw, 1400px) !important;
+    max-width: min(75vw, 1600px) !important;
   }
 
   /* 5. Skills page */
@@ -64,7 +64,7 @@
   .skills-width .max-w-5xl,
   .skills-width .max-w-6xl,
   .skills-width .max-w-7xl {
-    max-width: min(75vw, 1400px) !important;
+    max-width: min(75vw, 1600px) !important;
   }
 */
 
@@ -80,7 +80,7 @@
   .skills-width .max-w-5xl,
   .skills-width .max-w-6xl,
   .skills-width .max-w-7xl {
-    max-width: min(75vw, 1200px) !important;
+    max-width: min(75vw, 1600px) !important;
   }
 }
 /* This is the end of media block */
