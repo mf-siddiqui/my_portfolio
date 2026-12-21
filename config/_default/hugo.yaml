@@ -63,3 +63,9 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
