@@ -58,7 +58,7 @@ sections:
             <h3>Project Management</h3>
             <ul>
               <li>Dassault ENOVIA PLM</li>
-              <li>MS Project</li>
+              <li>Microsoft Project</li>
             </ul>
           </div>
 
