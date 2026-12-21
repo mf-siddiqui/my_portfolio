@@ -161,3 +161,14 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+
+
+
+/* Split Education and Experience pages (both read from data/authors/me.yaml).
+   - On /experience/ (is_education_first: false), the 2nd block is Education.
+   - On /education/ (is_education_first: true), the 2nd block is Experience. */
+.exp-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(2),
+.edu-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(2) {
+  display: none;
+}
