@@ -12,6 +12,43 @@ sections:
       title: Technical Skills
       text: |-
         <div class="skills-grid">
+
+          <div class="skill-card">
+            <h3>CAD Tools</h3>
+            <ul>
+              <li>SolidWorks (Certified Professional)</li>
+              <li>CATIA</li>
+              <li>NX</li>
+              <li>Open-CASCADE & FreeCAD</li>
+            </ul>
+          </div>
+
+
+          <div class="skill-card">
+            <h3>Numerical Analysis</h3>
+            <ul>
+              <li>ANSYS (Fluent, CFX, Structural, Dynamics, Composite PropPost &amp; Optimization Tools)</li>
+              <li>OpenFOAM</li>
+              <li>COMSOL Multiphysics</li>
+            </ul>
+          </div>
+
+          
+          <div class="skill-card">
+            <h3>Research Tools</h3>
+            <ul>
+              <li>OriginPro</li>
+              <li>Minitab</li>
+              <li>Tecplot</li>
+              <li>LaTeX</li>
+              <li>VOSviewer</li>
+            </ul>
+          </div>
+
+
+
+
+
           <div class="skill-card">
             <h3>Programming Tools</h3>
             <ul>
@@ -19,28 +56,9 @@ sections:
               <li>MATLAB</li>
               <li>EES</li>
               <li>Arduino-C</li>
-              <li>C++</li>
             </ul>
           </div>
-
-          <div class="skill-card">
-            <h3>Research Tools</h3>
-            <ul>
-              <li>LaTeX</li>
-              <li>OriginPro</li>
-              <li>Minitab</li>
-              <li>Tecplot</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Numerical Analysis</h3>
-            <ul>
-              <li>OpenFOAM</li>
-              <li>COMSOL Multiphysics</li>
-              <li>ANSYS (Fluent, CFX, Structural, Dynamics, Composite PropPost &amp; Optimization Tools)</li>
-            </ul>
-          </div>
+          
 
           <div class="skill-card">
             <h3>Project Management</h3>
@@ -50,20 +68,13 @@ sections:
             </ul>
           </div>
 
-          <div class="skill-card">
-            <h3>CAD Tools</h3>
-            <ul>
-              <li>SolidWorks</li>
-              <li>CATIA</li>
-              <li>NX</li>
-              <li>Open CASCADE</li>
-            </ul>
-          </div>
+
 
           <div class="skill-card">
             <h3>Language</h3>
             <ul>
               <li>English (C1, IELTS 7.5)</li>
+              <li>Urdu (Native)</li>
             </ul>
           </div>
         </div>
@@ -82,14 +93,14 @@ sections:
         <div class="skill-card skill-card-full">
           <div class="skill-card-cols">
             <ul>
-              <li>CNC machining</li>
-              <li>3D printing</li>
+              <li>CNC machining (2.5, 3, & 4 axis)</li>
+              <li>3D printing (FDM, SLA, & LPBF)</li>
               <li>Casting</li>
-              <li>Welding</li>
+              <li>Welding (TIG, MIG, Arc, & Gas)</li>
             </ul>
             <ul>
+              <li>EDM (die sink, & wire-cut)</li>
               <li>Injection molding</li>
-              <li>EDM</li>
               <li>Sheet-metal fabrication</li>
               <li>Powder sintering</li>
             </ul>
