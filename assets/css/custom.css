@@ -17,7 +17,7 @@
 }
 
 /* Width controls for tablet/desktop screens (keeps phones at full responsive width).
-   min(75vw, 1200px) uses 75% of the screen width, capped at 1200px on wide monitors. */
+   min(75vw, 1200px) uses 75% of the screen width, capped at 1600px on wide monitors. */
 @media (min-width: 768px) {
   /* 1. Hero / Bio section */
   .wide-hero .max-w-7xl {
