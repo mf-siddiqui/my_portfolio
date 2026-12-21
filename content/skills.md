@@ -33,22 +33,6 @@ sections:
             </ul>
           </div>
 
-          
-          <div class="skill-card">
-            <h3>Research Tools</h3>
-            <ul>
-              <li>OriginPro</li>
-              <li>Minitab</li>
-              <li>Tecplot</li>
-              <li>LaTeX</li>
-              <li>VOSviewer</li>
-            </ul>
-          </div>
-
-
-
-
-
           <div class="skill-card">
             <h3>Programming Tools</h3>
             <ul>
@@ -58,6 +42,17 @@ sections:
               <li>Arduino-C</li>
             </ul>
           </div>
+          
+          <div class="skill-card">
+            <h3>Research Writing Tools</h3>
+            <ul>
+              <li>OriginPro</li>
+              <li>Minitab</li>
+              <li>Tecplot</li>
+              <li>LaTeX</li>
+            </ul>
+          </div>
+
           
 
           <div class="skill-card">
