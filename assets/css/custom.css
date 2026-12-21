@@ -54,7 +54,7 @@
   }
 
   /* 5. Skills page */
-  .skills-width .container,
+/*  .skills-width .container,
   .skills-width .max-w-prose,
   .skills-width .max-w-lg,
   .skills-width .max-w-xl,
@@ -66,4 +66,24 @@
   .skills-width .max-w-7xl {
     max-width: min(75vw, 1400px) !important;
   }
+*/
+
+/* 5. Skills page */
+  .skills-width .container,
+  .skills-width .prose,
+  .skills-width .max-w-prose,
+  .skills-width .max-w-lg,
+  .skills-width .max-w-xl,
+  .skills-width .max-w-2xl,
+  .skills-width .max-w-3xl,
+  .skills-width .max-w-4xl,
+  .skills-width .max-w-5xl,
+  .skills-width .max-w-6xl,
+  .skills-width .max-w-7xl {
+    max-width: min(75vw, 1200px) !important;
+  }
+
+  
 }
+
+
