@@ -66,32 +66,58 @@ sections:
               <li>English (C1, IELTS 7.5)</li>
             </ul>
           </div>
+        </div>
+    design:
+      css_class: 'skills-width'
+      spacing:
+        padding: ['20px', '0', '20px', '0']
 
-          <div class="skill-card">
-            <h3>Hands-on Equipment</h3>
+  - block: markdown
+    content:
+      title: Hands-on Equipment
+      text: |-
+        <div class="skill-card skill-card-full">
+          <div class="skill-card-cols">
             <ul>
               <li>LDA</li>
               <li>PIV</li>
+            </ul>
+            <ul>
               <li>Laser 3D Scanner</li>
               <li>XRF Material Analyzer</li>
+            </ul>
+            <ul>
               <li>3D Printer</li>
               <li>Ultrasonic Flaw Detector</li>
             </ul>
           </div>
+        </div>
+    design:
+      css_class: 'skills-width'
+      spacing:
+        padding: ['20px', '0', '20px', '0']
 
-          <div class="skill-card">
-            <h3>Manufacturing Process Knowledge</h3>
+  - block: markdown
+    content:
+      title: Manufacturing Process Knowledge
+      text: |-
+        <div class="skill-card skill-card-full">
+          <div class="skill-card-cols">
             <ul>
               <li>CNC machining</li>
               <li>3D printing</li>
               <li>Casting</li>
               <li>Welding</li>
+            </ul>
+            <ul>
               <li>Injection molding</li>
               <li>EDM</li>
               <li>Sheet-metal fabrication</li>
-              <li>Composite part fabrication (Wet-layup, Vacuum-Assisted Resin Transfer Molding, Pre-preg &amp; Out-of-Autoclave)</li>
               <li>Powder sintering</li>
+            </ul>
+            <ul>
               <li>Hydrogen firing</li>
+              <li>Composite part fabrication (Wet-layup, Vacuum-Assisted Resin Transfer Molding, Pre-preg &amp; Out-of-Autoclave)</li>
             </ul>
           </div>
         </div>
