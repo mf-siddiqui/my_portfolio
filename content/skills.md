@@ -72,30 +72,8 @@ sections:
       spacing:
         padding: ['20px', '0', '20px', '0']
 
-  - block: markdown
-    content:
-      title: Hands-on Equipment
-      text: |-
-        <div class="skill-card skill-card-full">
-          <div class="skill-card-cols">
-            <ul>
-              <li>LDA</li>
-              <li>PIV</li>
-            </ul>
-            <ul>
-              <li>Laser 3D Scanner</li>
-              <li>XRF Material Analyzer</li>
-            </ul>
-            <ul>
-              <li>3D Printer</li>
-              <li>Ultrasonic Flaw Detector</li>
-            </ul>
-          </div>
-        </div>
-    design:
-      css_class: 'skills-width'
-      spacing:
-        padding: ['20px', '0', '20px', '0']
+
+
 
   - block: markdown
     content:
@@ -125,4 +103,35 @@ sections:
       css_class: 'skills-width'
       spacing:
         padding: ['20px', '0', '20px', '0']
+
+
+
+
+
+  - block: markdown
+    content:
+      title: Hands-on Equipment
+      text: |-
+        <div class="skill-card skill-card-full">
+          <div class="skill-card-cols">
+            <ul>
+              <li>LDA</li>
+              <li>PIV</li>
+            </ul>
+            <ul>
+              <li>Laser 3D Scanner</li>
+              <li>XRF Material Analyzer</li>
+            </ul>
+            <ul>
+              <li>3D Printer</li>
+              <li>Ultrasonic Flaw Detector</li>
+            </ul>
+          </div>
+        </div>
+    design:
+      css_class: 'skills-width'
+      spacing:
+        padding: ['20px', '0', '20px', '0']
+
+
 ---
