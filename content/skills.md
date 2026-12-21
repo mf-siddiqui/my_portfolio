@@ -88,7 +88,7 @@ sections:
           <div class="skill-card-cols">
             <ul>
               <li>CNC machining (2.5/3/4-axis)</li>
-              <li>3D printing (FDM, SLA, & LPBF)</li>
+              <li>3D printing (FDM, SLA/DLP, & LPBF)</li>
               <li>Casting</li>
               <li>Welding (TIG, MIG, Arc, & Gas)</li>
             </ul>
