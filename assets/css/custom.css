@@ -136,3 +136,28 @@
   font-size: 0.94rem;
   line-height: 1.45;
 }
+
+/* Full-width card layout for standalone sections on the Skills page */
+.skill-card-full {
+  width: 100%;
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.skill-card-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .skill-card-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .skill-card-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
