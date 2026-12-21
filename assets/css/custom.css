@@ -165,10 +165,14 @@
 
 
 
+
 /* Split Education and Experience pages (both read from data/authors/me.yaml).
-   - On /experience/ (is_education_first: false), the 2nd block is Education.
-   - On /education/ (is_education_first: true), the 2nd block is Experience. */
-.exp-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(2),
-.edu-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(2) {
+   - On /experience/, hide Education (2nd block).
+   - On /education/, hide Experience (1st block). */
+.exp-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(2) {
+  display: none;
+}
+
+.edu-only > div > .flex.flex-col.gap-16 > .w-full:nth-child(1) {
   display: none;
 }
