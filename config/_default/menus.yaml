@@ -4,11 +4,11 @@
   #   The weight parameter defines the order that the links will appear in.
 
 main:
-  - name: Bio
-    url: /
+  - name: Education
+    url: experience/
     weight: 10
 
-  - name: Education & Experiences
+  - name: Work Experience
     url: experience/
     weight: 20
     
