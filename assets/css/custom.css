@@ -82,6 +82,30 @@
   .skills-width .max-w-7xl {
     max-width: min(75vw, 1600px) !important;
   }
+
+
+
+/* 6. Certifications page */
+  .certs-width .container,
+  .certs-width .prose,
+  .certs-width .max-w-prose,
+  .certs-width .max-w-lg,
+  .certs-width .max-w-xl,
+  .certs-width .max-w-2xl,
+  .certs-width .max-w-3xl,
+  .certs-width .max-w-4xl,
+  .certs-width .max-w-5xl,
+  .certs-width .max-w-6xl,
+  .certs-width .max-w-7xl {
+    max-width: min(75vw, 1600px) !important;
+  }
+
+
+
+
+
+
+  
 }
 /* This is the end of media block */
 
