@@ -10,7 +10,7 @@ sections:
   - block: resume-awards
     content:
       username: me
-      title: Awards
+      title: Awards & Scholarships
     design:
       css_class: 'awards-width'
       date_format: January 2006
