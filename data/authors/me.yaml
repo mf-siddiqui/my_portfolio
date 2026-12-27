@@ -62,7 +62,7 @@ education:
     #   url: /uploads/resume.pdf
     #   icon: hero/arrow-down-tray
 
-  - degree: MS Mechanical Engineering
+  - degree: Master of Science Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
     start: 2021-09-01
     end: 2024-10-01
@@ -77,7 +77,7 @@ education:
       Courses:
       Advance Fluid Mechanics, Computational Fluid Dynamics, Advance Research Methodology, Advance Engineering Mathematics (PDEs), Sustainable Energy Systems, Convection Heat Transfer, Power Plant Engineering
 
-  - degree: BEng Mechanical Engineering
+  - degree: Bachelor of Engineering Mechanical Engineering
     institution: National University of Sciences and Technology (NUST)
     start: 2016-09-01
     end: 2020-07-01
