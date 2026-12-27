@@ -47,7 +47,7 @@ sections:
           </a>
           <a class="cert-card" href="https://www.cert-10-link.html" target="_blank" rel="noopener noreferrer">
             <img src="cert_10_McKinsey_Forward_Program.jpg" alt="McKinsey Forward Program">
-            <div class="cert-title">McKinsey Forward Program</div>
+            <div class="cert-title">McKinsey FORWARD Skill Development Program</div>
           </a>
         </div>
     design:
