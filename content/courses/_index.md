@@ -11,7 +11,7 @@ sections:
         <div class="certs-grid">
           <a class="cert-card" href="https://www.cert-1-link.html" target="_blank" rel="noopener noreferrer">
             <img src="cert_1_CSWP-MD.jpg" alt="Certified SOLIDWORKS Professional – Mechanical Design">
-            <div class="cert-title">Certified SOLIDWORKS Professional – Mechanical Design</div>
+            <div class="cert-title">Certified SOLIDWORKS Professional – CSWP-MDn</div>
           </a>
           <a class="cert-card" href="https://www.cert-2-link.html" target="_blank" rel="noopener noreferrer">
             <img src="cert_2_SOLIDWORKS%20PDM%20Certificate.jpg" alt="SOLIDWORKS PDM Certificate">
