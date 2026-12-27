@@ -6,7 +6,7 @@ type: landing
 sections:
   - block: markdown
     content:
-      title: Certifications
+      title: Certifications & Trainings
       text: |-
         <div class="certs-grid">
           <a class="cert-card" href="https://www.cert-1-link.html" target="_blank" rel="noopener noreferrer">
