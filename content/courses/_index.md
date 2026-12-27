@@ -43,7 +43,7 @@ sections:
           </a>
           <a class="cert-card" href="https://www.cert-9-link.html" target="_blank" rel="noopener noreferrer">
             <img src="cert_9_Aerospace%20Composites%20Training.jpg" alt="Aerospace Composites Training">
-            <div class="cert-title">Aerospace Composites Training</div>
+            <div class="cert-title">Aerospace Composites Design & Manufacturing Training</div>
           </a>
         </div>
     design:
