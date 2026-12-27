@@ -44,7 +44,7 @@ sections:
           <a class="cert-card" href="https://www.cert-9-link.html" target="_blank" rel="noopener noreferrer">
             <img src="cert_9_Aerospace%20Composites%20Training.jpg" alt="Aerospace Composites Training">
             <div class="cert-title">Aerospace Composites Training</div>
-         </a>
+          </a>
 /*          <a class="cert-card" href="https://www.cert-10-link.html" target="_blank" rel="noopener noreferrer">
               <img src="cert_10_McKinsey_Forward_Program.jpg" alt="McKinsey Forward Program">
               <div class="cert-title">McKinsey Forward Program</div>
